@@ -16,11 +16,11 @@ In this lab we learned how to create a half adder and a full adder in verilog, a
 
 \#\# Lab Questions  
 \#\#\# 1 \- How might you add more than two bits together?  
-You can add more than two bits together by adding more and more adders in sequence, the more bits the more adders that will be needed however
+You can add more than two bits together by adding more and more adders in sequence and wiring the carry out from one into the carry in of the next.
 
 \#\#\# 2 \- What is the importance of the XOR gate in an adder?  
 The XOR is useful as it represents the output bit Y \- when both input bits are 1, the output is 0, and the carry is a 1
 
 \#\#\# 3 \- What is the largest number a two bit adder can handle? What happens when  
 you go over?  
-The largest it would be would be three and if you were to add two set of 11 11 together you would overflow to 110 which would make it 6 rather.
+The largest each adder can handle individually would be would be 11, and if you were to add two sets of 11 together you would overflow to 110 which would make it 6 rather.
